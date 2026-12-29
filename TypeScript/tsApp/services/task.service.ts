@@ -1,7 +1,7 @@
 import { Task } from "../models/task.model";
 import { AppError } from "../errors/AppError";
 
-export const createTak = async (data: any) => {
+export const createTask = async (data: any) => {
     const task = await Task.create(data);
 
     return task;
