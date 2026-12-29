@@ -1,6 +1,5 @@
 import mongoose from "mongoose";
 import { Schema } from "mongoose";
-import { minLength } from "zod";
 
 const taskSchema = new Schema({
     title: {
@@ -12,7 +11,7 @@ const taskSchema = new Schema({
     description: String,
     status: {
         type: String,
-        enum: ["tod-do", "in-progress", "done"],
+        enum: ["to-do", "in-progress", "done"],
         default: "to-do"
     },
     priority: {
